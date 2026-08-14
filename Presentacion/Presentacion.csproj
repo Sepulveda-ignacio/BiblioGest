@@ -1,0 +1,481 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{D52CB5E0-2D6D-4064-92EE-3B892028A6AE}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Presentacion</RootNamespace>
+    <AssemblyName>Presentacion</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="BouncyCastle.Cryptography, Version=2.0.0.0, Culture=neutral, PublicKeyToken=072edcf4a5328938, processorArchitecture=MSIL">
+      <HintPath>..\packages\BouncyCastle.Cryptography.2.6.2\lib\net461\BouncyCastle.Cryptography.dll</HintPath>
+    </Reference>
+    <Reference Include="ClosedXML, Version=0.105.0.0, Culture=neutral, PublicKeyToken=fd1eb21b62ae805b, processorArchitecture=MSIL">
+      <HintPath>..\packages\ClosedXML.0.105.0\lib\netstandard2.0\ClosedXML.dll</HintPath>
+    </Reference>
+    <Reference Include="ClosedXML.Parser, Version=1.0.0.0, Culture=neutral, PublicKeyToken=1d5f7376574c51ec, processorArchitecture=MSIL">
+      <HintPath>..\packages\ClosedXML.Parser.2.0.0\lib\netstandard2.0\ClosedXML.Parser.dll</HintPath>
+    </Reference>
+    <Reference Include="DocumentFormat.OpenXml, Version=3.1.1.0, Culture=neutral, PublicKeyToken=8fb06cb64d019a17, processorArchitecture=MSIL">
+      <HintPath>..\packages\DocumentFormat.OpenXml.3.1.1\lib\net46\DocumentFormat.OpenXml.dll</HintPath>
+    </Reference>
+    <Reference Include="DocumentFormat.OpenXml.Framework, Version=3.1.1.0, Culture=neutral, PublicKeyToken=8fb06cb64d019a17, processorArchitecture=MSIL">
+      <HintPath>..\packages\DocumentFormat.OpenXml.Framework.3.1.1\lib\net46\DocumentFormat.OpenXml.Framework.dll</HintPath>
+    </Reference>
+    <Reference Include="ExcelNumberFormat, Version=1.1.0.0, Culture=neutral, PublicKeyToken=23c6f5d73be07eca, processorArchitecture=MSIL">
+      <HintPath>..\packages\ExcelNumberFormat.1.1.0\lib\net20\ExcelNumberFormat.dll</HintPath>
+    </Reference>
+    <Reference Include="itextsharp, Version=5.5.13.5, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>..\packages\iTextSharp.5.5.13.5\lib\net461\itextsharp.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Bcl.HashCode, Version=1.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Bcl.HashCode.1.1.1\lib\net461\Microsoft.Bcl.HashCode.dll</HintPath>
+    </Reference>
+    <Reference Include="RBush, Version=4.0.0.0, Culture=neutral, PublicKeyToken=c77e27b81f4d0187, processorArchitecture=MSIL">
+      <HintPath>..\packages\RBush.Signed.4.0.0\lib\net47\RBush.dll</HintPath>
+    </Reference>
+    <Reference Include="SixLabors.Fonts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=d998eea7b14cab13, processorArchitecture=MSIL">
+      <HintPath>..\packages\SixLabors.Fonts.1.0.0\lib\netstandard2.0\SixLabors.Fonts.dll</HintPath>
+    </Reference>
+    <Reference Include="System">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\System.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Buffers.4.5.1\lib\net461\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core" />
+    <Reference Include="System.Memory, Version=4.0.1.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Memory.4.5.5\lib\net461\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.4.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=4.0.6.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.4.7.0\lib\netstandard2.0\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AAClases\SesionGlobal.cs" />
+    <Compile Include="AAClases\ValidaRut.cs" />
+    <Compile Include="Categorias\PCategorias.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Categorias\PCategorias.Designer.cs">
+      <DependentUpon>PCategorias.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Categorias\P_ModalCategoria.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Categorias\P_ModalCategoria.Designer.cs">
+      <DependentUpon>P_ModalCategoria.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Clientes\PClientes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Clientes\PClientes.Designer.cs">
+      <DependentUpon>PClientes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormBase.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Libros\PLibros.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Libros\PLibros.Designer.cs">
+      <DependentUpon>PLibros.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Localidades\PCom.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Localidades\PCom.Designer.cs">
+      <DependentUpon>PCom.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Localidades\PProv.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Localidades\PProv.Designer.cs">
+      <DependentUpon>PProv.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Localidades\PReg.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Localidades\PReg.Designer.cs">
+      <DependentUpon>PReg.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Nuevo_Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nuevo_Login.Designer.cs">
+      <DependentUpon>Nuevo_Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Nuevo_Menu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nuevo_Menu.Designer.cs">
+      <DependentUpon>Nuevo_Menu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Prestamos\PSanciones.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Prestamos\PSanciones.Designer.cs">
+      <DependentUpon>PSanciones.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Prestamos\PPrestamoDetalle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Prestamos\PPrestamoDetalle.Designer.cs">
+      <DependentUpon>PPrestamoDetalle.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Prestamos\PPrestamos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Prestamos\PPrestamos.Designer.cs">
+      <DependentUpon>PPrestamos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Prestamos\PReservas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Prestamos\PReservas.Designer.cs">
+      <DependentUpon>PReservas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\PAuditoria.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\PAuditoria.Designer.cs">
+      <DependentUpon>PAuditoria.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\PReportes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\PReportes.Designer.cs">
+      <DependentUpon>PReportes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Usuarios\PCambiarClave.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Usuarios\PCambiarClave.Designer.cs">
+      <DependentUpon>PCambiarClave.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Usuarios\PUsuarios.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Usuarios\PUsuarios.Designer.cs">
+      <DependentUpon>PUsuarios.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Categorias\PCategorias.resx">
+      <DependentUpon>PCategorias.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Categorias\P_ModalCategoria.resx">
+      <DependentUpon>P_ModalCategoria.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Clientes\PClientes.resx">
+      <DependentUpon>PClientes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Libros\PLibros.resx">
+      <DependentUpon>PLibros.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Localidades\PCom.resx">
+      <DependentUpon>PCom.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Localidades\PProv.resx">
+      <DependentUpon>PProv.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Localidades\PReg.resx">
+      <DependentUpon>PReg.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nuevo_Login.resx">
+      <DependentUpon>Nuevo_Login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nuevo_Menu.resx">
+      <DependentUpon>Nuevo_Menu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Prestamos\PSanciones.resx">
+      <DependentUpon>PSanciones.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Prestamos\PPrestamoDetalle.resx">
+      <DependentUpon>PPrestamoDetalle.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Prestamos\PPrestamos.resx">
+      <DependentUpon>PPrestamos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Prestamos\PReservas.resx">
+      <DependentUpon>PReservas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\PAuditoria.resx">
+      <DependentUpon>PAuditoria.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\PReportes.resx">
+      <DependentUpon>PReportes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Usuarios\PCambiarClave.resx">
+      <DependentUpon>PCambiarClave.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Usuarios\PUsuarios.resx">
+      <DependentUpon>PUsuarios.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Datos\Datos.csproj">
+      <Project>{7a09a2de-c894-4b6d-8d28-f539ea00dd0c}</Project>
+      <Name>Datos</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Entidad\Entidad.csproj">
+      <Project>{35d066bc-0254-4242-b1d9-8584c34f5185}</Project>
+      <Name>Entidad</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Negocio\Negocio.csproj">
+      <Project>{ad96768f-c9b8-426b-b671-641309d5fd14}</Project>
+      <Name>Negocio</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\libro-abierto.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\usuario %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-reloj-32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\boton-de-inicio.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\libro.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-libro-abierto-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\menu.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\clientes-potenciales.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\nueva-cuenta.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\alfiler-de-mapa.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\transaccion.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\transaccion1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\prestamos.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\reserva.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\multa.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\informe-de-negocios.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\reporte-de-negocios.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\reporte.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-informe-32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\informe.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-informe-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-informew-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-ayuda-34.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-manual-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-información-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-configuración-32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-contraseña-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-cerrar-sesión-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-salida-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-accede-redondeado-derecho-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-manual-241.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-multa-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-reserva-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-periodo-de-préstamo-de-libros-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-transacción-34.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-x-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-x-241.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-minimizar-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-maximizar-la-ventana-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\flecha_abajo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-ubicación-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-ubicación-241.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\flecha_arriba.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-libro-50 %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-libro-100.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\libro-abierto1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\libro-abierto11.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\libro-abierto22.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\libro-abiertozz.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\login_books_256.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\books_small.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\books_largeaaa.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-usuario-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8_contraseña-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8_contraseña-241.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-contraseñascs-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-eye-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons833-eye2-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\iconsss-candado-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-escudo-de-usuario-28.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-salida-28.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons2378-contraseña23-24.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
